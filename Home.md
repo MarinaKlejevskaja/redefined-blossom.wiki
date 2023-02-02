@@ -20,4 +20,4 @@ Contributions to this project are welcome and encouraged. If you are interested 
 This project is licensed under the [MIT License](https://github.com/%3CYOUR-USERNAME%3E/sample-project/blob/master/LICENSE).
 
 ## Contact
-For any questions or concerns, please open an issue in the [Issues](https://github.com/%3CYOUR-USERNAME%3E/sample-project/issues) section or email us at [sampleproject@example.com](mailto:sampleproject@example.com).
+For any questions or concerns, please open an issue in the [Issues](https://github.com/%3CYOUR-USERNAME%3E/sample-project/issues) section or email us at [marina.klejevskaja@gmail.com](mailto:marina.klejevskaja@gmail.com).
