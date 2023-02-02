@@ -9,15 +9,15 @@ This is a sample project aimed at showcasing various features of Github and how 
 - To showcase the different tools and features available in Github for project management.
 ## Getting Started
 - Fork this repository to your Github account.
-- Clone the repository to your local machine using git clone https://github.com/<YOUR-USERNAME>/sample-project.git.
+- Clone the repository to your local machine using git clone https://github.com/MarinaKlejevskaja/redefined-blossom.git.
 - Create a new branch for the changes you want to make using git checkout -b <branch-name>.
 - Make your changes, commit and push to the remote repository.
 - Create a pull request for your changes to be reviewed and merged.
 ## Contributing
-Contributions to this project are welcome and encouraged. If you are interested in contributing, please read the [CONTRIBUTING.md](https://github.com/%3CYOUR-USERNAME%3E/sample-project/blob/master/CONTRIBUTING.md) file for guidelines.
+Contributions to this project are welcome and encouraged. If you are interested in contributing, please read the [CONTRIBUTING.md](https://github.com/MarinaKlejevskaja/redefined-blossom/blob/master/CONTRIBUTING.md) file for guidelines.
 
 ## License
-This project is licensed under the [MIT License](https://github.com/%3CYOUR-USERNAME%3E/sample-project/blob/master/LICENSE).
+This project is licensed under the [MIT License](https://github.com/MarinaKlejevskaja/redefined-blossom/blob/master/LICENSE).
 
 ## Contact
-For any questions or concerns, please open an issue in the [Issues](https://github.com/%3CYOUR-USERNAME%3E/sample-project/issues) section or email us at [marina.klejevskaja@gmail.com](mailto:marina.klejevskaja@gmail.com).
+For any questions or concerns, please open an issue in the [Issues](https://github.com/MarinaKlejevskaja/redefined-blossom/issues) section or email us at [marina.klejevskaja@gmail.com](mailto:marina.klejevskaja@gmail.com).
