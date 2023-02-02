@@ -8,12 +8,5 @@ This is a sample project aimed at showcasing various features of Github and how 
 - To illustrate the usage of Github for version control, bug tracking, and collaboration.
 - To showcase the different tools and features available in Github for project management.
 
-## Getting Started
-- Fork this repository to your Github account.
-- Clone the repository to your local machine using git clone https://github.com/MarinaKlejevskaja/redefined-blossom.git.
-- Create a new branch for the changes you want to make using git checkout -b <branch-name>.
-- Make your changes, commit and push to the remote repository.
-- Create a pull request for your changes to be reviewed and merged.
-
 ## Contact
 For any questions or concerns, please open an issue in the [Issues](https://github.com/MarinaKlejevskaja/redefined-blossom/issues) section or email us at [marina.klejevskaja@gmail.com](mailto:marina.klejevskaja@gmail.com).
